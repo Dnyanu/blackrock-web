@@ -1,0 +1,74 @@
+.hero-section {
+  background: #002b5c;
+  color: white;
+  text-align: center;
+  padding: 80px 20px;
+
+  h1 {
+    font-size: 2.8rem;
+    margin-bottom: 16px;
+  }
+
+  button {
+    background: #fbbd08;
+    border: none;
+    padding: 12px 24px;
+    font-size: 1rem;
+    cursor: pointer;
+    margin-top: 24px;
+    border-radius: 6px;
+  }
+}
+
+.about-snapshot,
+.services-overview,
+.why-choose,
+.industries,
+.cta-band {
+  padding: 40px 20px;
+  text-align: center;
+
+  h2 {
+    margin-bottom: 16px;
+  }
+}
+
+.service-cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+
+  .card {
+    background: #eef1f5;
+    padding: 24px 16px;
+    width: 200px;
+    border-radius: 6px;
+  }
+}
+
+.industry-items {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+
+  .item {
+    background: #eef1f5;
+    padding: 16px;
+    border-radius: 6px;
+    width: 140px;
+  }
+}
+
+.cta-band {
+  background: #002b5c;
+  color: white;
+  button {
+    background: #fbbd08;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 6px;
+    font-size: 1rem;
+    cursor: pointer;
+  }
+}

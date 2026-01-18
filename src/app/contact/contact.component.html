@@ -1,0 +1,47 @@
+<section class="contact-page">
+  <h1>Contact Us</h1>
+
+  <div class="contact-info">
+    <div class="info-card">
+      <h3>Office Address</h3>
+      <p>Navi Mumbai, Maharashtra, India</p>
+    </div>
+    <div class="info-card">
+      <h3>Phone</h3>
+      <p>+91 836 964 1139</p>
+    </div>
+    <div class="info-card">
+      <h3>Email</h3>
+      <p>blackrck333&#64;gmail.com</p>
+    </div>
+  </div>
+
+  <div class="enquiry-form">
+    <h2>Send Us a Message</h2>
+    <form #contactForm="ngForm">
+      <div class="form-group">
+        <label for="name">Your Name</label>
+        <input id="name" name="name" type="text" ngModel required />
+      </div>
+
+      <div class="form-group">
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" ngModel required />
+      </div>
+
+      <div class="form-group">
+        <label for="phone">Phone</label>
+        <input id="phone" name="phone" type="tel" ngModel />
+      </div>
+
+      <div class="form-group">
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="4" ngModel required></textarea>
+      </div>
+
+      <button type="submit" [disabled]="!contactForm.valid">
+        Submit
+      </button>
+    </form>
+  </div>
+</section>
